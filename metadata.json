@@ -1,0 +1,5 @@
+{
+  "name": "AI Space Designer",
+  "description": "An AI-powered 3D space planning and design tool. Generate 2D layouts from text and visualize them in 3D with realistic renderings.",
+  "requestFramePermissions": []
+}
